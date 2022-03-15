@@ -1,0 +1,1 @@
+[¿Cómo funciona el SAT?](https://github.com/Platoniq/decidim-indices/wiki/%C2%BFC%C3%B3mo-funciona-el-SAT%3F)
