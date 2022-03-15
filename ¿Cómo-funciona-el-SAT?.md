@@ -13,13 +13,13 @@ Tercero los feedback del Set Selt-Assessment (sat)
 
 ## Gestionar un Selt-Assessment tool 
 1. Creas un feedback 
-1.1 Le añades una descripción
-1.2 Añades los hashtag 
-1.3 Añades el peso de los hashtag (para dar importancia)
-1.4 La relevancia tipo ahora mismo es 10
-2. Añades más feedbacks
+2. Le añades una descripción
+3. Añades los hashtag 
+4. Añades el peso de los hashtag (para dar importancia)
+5. La relevancia tipo ahora mismo es 10
+6. Añades más feedbacks
 
 ## Ver el Feedback text
 1. Cuando contestas la encuesta tienes
-1.1 Cuantos puntos de relevancia
-1.2 Que % de match con las respuestas en hasthags has contestado
+2. Cuantos puntos de relevancia
+3. Que % de match con las respuestas en hasthags has contestado
